@@ -1,5 +1,4 @@
 # Welcome to the ibm-wave3-plasma wiki!
-
 #Plasma
 ## Making Sense of the Web
 
