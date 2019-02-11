@@ -1,5 +1,5 @@
 # Input
-**GET**
+**Consume URL from Message Bus**
 {
 
 timestamp:
@@ -12,8 +12,7 @@ timestamp:
 }
 
 
-# Output
-**POST**
+## # Message Output Produced to Message Bus
 {
 
 `domain:`
