@@ -1,5 +1,5 @@
 # Welcome to the ibm-wave3-plasma wiki!
-#Plasma
+# Plasma
 ## Making Sense of the Web
 
 Plasma is  a Search platform allows searching semantically index knowledge.
