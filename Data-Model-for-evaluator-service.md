@@ -1,7 +1,7 @@
 # Input
 **Consume from Message Bus**
 {
-
+ `timestamp:`
 `domain:`
 
 `concept:`
@@ -10,3 +10,18 @@
 
 `DocumentObject:`
 }
+### Message Output Produced to Message Bus
+
+`{`
+   `domain:`
+
+   `concept:`
+
+   `urls:["","",""]`
+
+   `DocumentObject:`
+                                                                                         `}  `
+   `level:`
+
+   `confidence score:  `
+`}`
