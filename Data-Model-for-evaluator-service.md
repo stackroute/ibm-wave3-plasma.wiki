@@ -1,2 +1,12 @@
 # Input
-**Consume URL from Message Bus**
+**Consume from Message Bus**
+{
+
+`domain:`
+
+`concept:`
+
+`urls:["","",""]`
+
+`DocumentObject:`
+}
