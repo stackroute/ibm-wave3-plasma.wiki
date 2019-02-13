@@ -20,7 +20,7 @@
 
    `concept:`
 
-   `urls:["","",""]`
+   `url:`
 
    `DocumentObject:`
              
