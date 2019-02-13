@@ -2,15 +2,16 @@
 ### Consume from Message Bus
 
 {
- `timestamp:`
 
- `domain:`
+`timestamp:`
 
- `concept:`
+`domain:`
 
- `urls:["","",""]`
+`concept:`
 
- `DocumentObject:`
+`url:`
+
+`DocumentObject:`
 }
 ### Message Output Produced to Message Bus
 
