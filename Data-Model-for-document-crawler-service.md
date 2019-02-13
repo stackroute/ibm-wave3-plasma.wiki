@@ -2,7 +2,7 @@
 **Consume URL from Message Bus**
 {
 
-timestamp:
+`timestamp:`
 
 `domain:`
 
