@@ -19,7 +19,7 @@ timestamp:
 
 `concept:`
 
-`urls:["","",""]`
+`url:`
 
 `DocumentObject:`
 }
