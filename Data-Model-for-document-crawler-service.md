@@ -15,6 +15,8 @@
 ## # Message Output Produced to Message Bus
 {
 
+`timestamp:`
+
 `domain:`
 
 `concept:`
