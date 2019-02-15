@@ -1,4 +1,4 @@
-## Input HTTP REST Request
+## Input 
 
 ### POST
  `{`
@@ -8,7 +8,7 @@
 `}`
 
 
-### Message Output Produced to Message Bus
+### Output
 
 `{`
 
