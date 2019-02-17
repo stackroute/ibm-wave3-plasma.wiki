@@ -23,7 +23,7 @@
 
 `url:`
 
-`DocumentObject:`
+`Document:`
 }
 
 
