@@ -1,5 +1,5 @@
 # Input
-**Consume URL from Message Bus**
+## Consume URL from Message Bus
 {
 
 `timestamp:`
@@ -12,7 +12,7 @@
 }
 
 
-## # Message Output Produced to Message Bus
+##  Message Output Produced to Message Bus
 {
 
 `timestamp:`
