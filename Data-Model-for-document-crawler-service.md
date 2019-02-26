@@ -6,7 +6,7 @@
 
 `domain:`
 
-`concept:`
+`concepts:`
 
 `urls:["","",""]`
 }
