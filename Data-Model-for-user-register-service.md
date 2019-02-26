@@ -1,5 +1,5 @@
 # User Registration Page
-## Input:
+# Input:
 {
 `Id:" ",`
 `Name:" ",`
@@ -10,7 +10,5 @@
 `SetPassword:" ",`
 `ConfirmPassword:" "`
 }
-## Output:
-{
-  `Registered Successfully`
-}
+# Output:
+## message output produced to message bus
