@@ -1,5 +1,5 @@
 # Input
-**Consume URL from Message Bus**
+**Consume topic from Message Bus**
 
 {
 
