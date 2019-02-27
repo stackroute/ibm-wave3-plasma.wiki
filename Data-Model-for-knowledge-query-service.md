@@ -8,14 +8,34 @@
   `domain:`
 
   `concepts:[]`
-  
   }
 
 
 # Output
 **Produce topic to Message Bus**
-
+{
+   userId:X
+[
   {
+
+  `timestamp:`
+  
+
+  `domain:`
+
+  `concept:`
+
+  `description:`
+
+  `title:`
+
+  `keywords:`
+
+  `url:`
+
+  
+},
+ {
 
   `timestamp:`
 
@@ -30,10 +50,9 @@
   `keywords:`
 
   `url:`
-
-  `level:`
-
-  `confidenceScore:`
-
+  
+   }
+ ]
 }
+
 
