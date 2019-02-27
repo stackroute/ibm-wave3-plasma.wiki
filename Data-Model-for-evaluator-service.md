@@ -28,5 +28,11 @@
    `confidence score:  `
     
    `timestamp:`
+ 
+   `description:`
+ 
+   `title:`
+ 
+   `keywords:`
 
 }
