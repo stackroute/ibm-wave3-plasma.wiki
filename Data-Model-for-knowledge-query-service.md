@@ -1,5 +1,6 @@
 .# Input
 **Consume topic from Message Bus**
+  
   { 
   
   `level:`
@@ -8,7 +9,7 @@
 
   `concepts:[]`
   
- }
+  }
 
 
 # Output
